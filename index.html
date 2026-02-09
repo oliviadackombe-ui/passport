@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Care Tech Fest – 1 Passport</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="passport" data-state="cover">
+      <section class="passport-cover" aria-label="Passport cover">
+        <div class="cover-content">
+          <div class="logo-ring" aria-hidden="true">
+            <div class="logo-placeholder">Argenti Logo</div>
+          </div>
+          <h1>CARE TECH FEST – 1</h1>
+          <button class="open-passport" type="button">Open Passport</button>
+        </div>
+      </section>
+
+      <section class="passport-inside" aria-label="Passport inside">
+        <div class="inside-header">
+          <button class="close-passport" type="button" aria-label="Close passport">
+            Close
+          </button>
+        </div>
+        <div class="pages">
+          <article class="page left-page">
+            <h2>Passport</h2>
+            <p class="meta">
+              Event: <strong>Care Tech Fest – 1</strong>
+            </p>
+            <p class="meta">
+              Holder: <strong>Guest</strong>
+            </p>
+            <div class="stamp-count">
+              <span class="count-value">0</span>
+              <span class="count-total">/ 8</span>
+            </div>
+            <p class="hint">Collect stamps by scanning event QR codes.</p>
+            <button class="download-cert" type="button" disabled>
+              Download Certificate
+            </button>
+          </article>
+
+          <article class="page right-page">
+            <header class="stamps-header">
+              <h2>Stamps Collected</h2>
+              <div class="pill">
+                <span class="pill-count">0</span>
+                <span class="pill-total">/ 8</span>
+              </div>
+            </header>
+            <div class="fully-stamped" hidden>FULLY STAMPED</div>
+            <div class="stamps-grid" aria-live="polite"></div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="apps.js"></script>
+  </body>
+</html>
